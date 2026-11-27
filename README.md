@@ -25,6 +25,8 @@ Desenvolvi o projeto como atividade acadêmica, aplicando conceitos básicos de 
 - Linguagem C
 - Visual Studio Code
 - GitHub
+- chatgpt
+  
 
 ## Como acessar
 
